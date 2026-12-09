@@ -1,0 +1,542 @@
+[
+  {
+    "id": "pg-001",
+    "name": "Hazratganj Aarambh House",
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "city": "Lucknow",
+    "address": "Hazratganj, Gomti Nagar, Lucknow",
+    "monthlyRent": 9200,
+    "securityDeposit": 18400,
+    "genderPreference": "boys",
+    "roomTypes": [
+      "Single sharing",
+      "Double sharing"
+    ],
+    "amenities": [
+      "Wi-Fi",
+      "Housekeeping",
+      "RO water",
+      "Power backup"
+    ],
+    "rating": 4.4,
+    "reviews": 28,
+    "availableRooms": 4,
+    "foodAvailable": true,
+    "AC": true,
+    "description": "A bright, welcoming home with quick access to offices, colleges, and daily essentials. Located in Hazratganj, Lucknow, with convenient transport links nearby."
+  },
+  {
+    "id": "pg-002",
+    "name": "Aliganj Olive Courtyard PG",
+    "images": [
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "city": "Lucknow",
+    "address": "Aliganj, Gomti Nagar, Lucknow",
+    "monthlyRent": 14150,
+    "securityDeposit": 28300,
+    "genderPreference": "girls",
+    "roomTypes": [
+      "Single sharing",
+      "Double sharing",
+      "Triple sharing"
+    ],
+    "amenities": [
+      "Wi-Fi",
+      "CCTV",
+      "Laundry",
+      "Meals",
+      "Housekeeping"
+    ],
+    "rating": 4.6,
+    "reviews": 46,
+    "availableRooms": 3,
+    "foodAvailable": true,
+    "AC": true,
+    "description": "A secure, sunlit residence with home-style meals, tidy common areas, and a friendly resident community. Located in Aliganj, Lucknow, with convenient transport links nearby."
+  },
+  {
+    "id": "pg-003",
+    "name": "Indira UrbanNest Living",
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "city": "Lucknow",
+    "address": "Indira Nagar, Gomti Nagar, Lucknow",
+    "monthlyRent": 18300,
+    "securityDeposit": 36600,
+    "genderPreference": "unisex",
+    "roomTypes": [
+      "Single sharing",
+      "Studio"
+    ],
+    "amenities": [
+      "Wi-Fi",
+      "Gym",
+      "AC",
+      "Power backup",
+      "Laundry"
+    ],
+    "rating": 4.7,
+    "reviews": 63,
+    "availableRooms": 2,
+    "foodAvailable": false,
+    "AC": false,
+    "description": "Modern furnished rooms with flexible common spaces, reliable connectivity, and helpful on-site support. Located in Indira Nagar, Lucknow, with convenient transport links nearby."
+  },
+  {
+    "id": "pg-004",
+    "name": "Lajpat Aarambh House",
+    "images": [
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "city": "Delhi",
+    "address": "Lajpat Nagar, South Delhi",
+    "monthlyRent": 9650,
+    "securityDeposit": 19300,
+    "genderPreference": "boys",
+    "roomTypes": [
+      "Single sharing",
+      "Double sharing"
+    ],
+    "amenities": [
+      "Wi-Fi",
+      "Housekeeping",
+      "RO water",
+      "Power backup"
+    ],
+    "rating": 4.5,
+    "reviews": 31,
+    "availableRooms": 5,
+    "foodAvailable": true,
+    "AC": true,
+    "description": "A bright, welcoming home with quick access to offices, colleges, and daily essentials. Located in Lajpat Nagar, Delhi, with convenient transport links nearby."
+  },
+  {
+    "id": "pg-005",
+    "name": "Saket Olive Courtyard PG",
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "city": "Delhi",
+    "address": "Saket, South Delhi",
+    "monthlyRent": 14600,
+    "securityDeposit": 29200,
+    "genderPreference": "girls",
+    "roomTypes": [
+      "Single sharing",
+      "Double sharing",
+      "Triple sharing"
+    ],
+    "amenities": [
+      "Wi-Fi",
+      "CCTV",
+      "Laundry",
+      "Meals",
+      "Housekeeping"
+    ],
+    "rating": 4.7,
+    "reviews": 49,
+    "availableRooms": 4,
+    "foodAvailable": true,
+    "AC": true,
+    "description": "A secure, sunlit residence with home-style meals, tidy common areas, and a friendly resident community. Located in Saket, Delhi, with convenient transport links nearby."
+  },
+  {
+    "id": "pg-006",
+    "name": "Mukherjee UrbanNest Living",
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "city": "Delhi",
+    "address": "Mukherjee Nagar, South Delhi",
+    "monthlyRent": 18750,
+    "securityDeposit": 37500,
+    "genderPreference": "unisex",
+    "roomTypes": [
+      "Single sharing",
+      "Studio"
+    ],
+    "amenities": [
+      "Wi-Fi",
+      "Gym",
+      "AC",
+      "Power backup",
+      "Laundry"
+    ],
+    "rating": 4.8,
+    "reviews": 66,
+    "availableRooms": 3,
+    "foodAvailable": false,
+    "AC": false,
+    "description": "Modern furnished rooms with flexible common spaces, reliable connectivity, and helpful on-site support. Located in Mukherjee Nagar, Delhi, with convenient transport links nearby."
+  },
+  {
+    "id": "pg-007",
+    "name": "Sector Aarambh House",
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "city": "Noida",
+    "address": "Sector 62, Noida, Uttar Pradesh",
+    "monthlyRent": 10100,
+    "securityDeposit": 20200,
+    "genderPreference": "boys",
+    "roomTypes": [
+      "Single sharing",
+      "Double sharing"
+    ],
+    "amenities": [
+      "Wi-Fi",
+      "Housekeeping",
+      "RO water",
+      "Power backup"
+    ],
+    "rating": 4.6,
+    "reviews": 34,
+    "availableRooms": 6,
+    "foodAvailable": true,
+    "AC": true,
+    "description": "A bright, welcoming home with quick access to offices, colleges, and daily essentials. Located in Sector 62, Noida, with convenient transport links nearby."
+  },
+  {
+    "id": "pg-008",
+    "name": "Sector Olive Courtyard PG",
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "city": "Noida",
+    "address": "Sector 137, Noida, Uttar Pradesh",
+    "monthlyRent": 15050,
+    "securityDeposit": 30100,
+    "genderPreference": "girls",
+    "roomTypes": [
+      "Single sharing",
+      "Double sharing",
+      "Triple sharing"
+    ],
+    "amenities": [
+      "Wi-Fi",
+      "CCTV",
+      "Laundry",
+      "Meals",
+      "Housekeeping"
+    ],
+    "rating": 4.8,
+    "reviews": 52,
+    "availableRooms": 5,
+    "foodAvailable": true,
+    "AC": true,
+    "description": "A secure, sunlit residence with home-style meals, tidy common areas, and a friendly resident community. Located in Sector 137, Noida, with convenient transport links nearby."
+  },
+  {
+    "id": "pg-009",
+    "name": "Sector UrbanNest Living",
+    "images": [
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "city": "Noida",
+    "address": "Sector 18, Noida, Uttar Pradesh",
+    "monthlyRent": 19200,
+    "securityDeposit": 38400,
+    "genderPreference": "unisex",
+    "roomTypes": [
+      "Single sharing",
+      "Studio"
+    ],
+    "amenities": [
+      "Wi-Fi",
+      "Gym",
+      "AC",
+      "Power backup",
+      "Laundry"
+    ],
+    "rating": 4.9,
+    "reviews": 69,
+    "availableRooms": 4,
+    "foodAvailable": false,
+    "AC": false,
+    "description": "Modern furnished rooms with flexible common spaces, reliable connectivity, and helpful on-site support. Located in Sector 18, Noida, with convenient transport links nearby."
+  },
+  {
+    "id": "pg-010",
+    "name": "Koramangala Aarambh House",
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "city": "Bangalore",
+    "address": "Koramangala, Bengaluru, Karnataka",
+    "monthlyRent": 10550,
+    "securityDeposit": 21100,
+    "genderPreference": "boys",
+    "roomTypes": [
+      "Single sharing",
+      "Double sharing"
+    ],
+    "amenities": [
+      "Wi-Fi",
+      "Housekeeping",
+      "RO water",
+      "Power backup"
+    ],
+    "rating": 4.4,
+    "reviews": 37,
+    "availableRooms": 4,
+    "foodAvailable": true,
+    "AC": true,
+    "description": "A bright, welcoming home with quick access to offices, colleges, and daily essentials. Located in Koramangala, Bangalore, with convenient transport links nearby."
+  },
+  {
+    "id": "pg-011",
+    "name": "HSR Olive Courtyard PG",
+    "images": [
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "city": "Bangalore",
+    "address": "HSR Layout, Bengaluru, Karnataka",
+    "monthlyRent": 15500,
+    "securityDeposit": 31000,
+    "genderPreference": "girls",
+    "roomTypes": [
+      "Single sharing",
+      "Double sharing",
+      "Triple sharing"
+    ],
+    "amenities": [
+      "Wi-Fi",
+      "CCTV",
+      "Laundry",
+      "Meals",
+      "Housekeeping"
+    ],
+    "rating": 4.6,
+    "reviews": 55,
+    "availableRooms": 3,
+    "foodAvailable": true,
+    "AC": true,
+    "description": "A secure, sunlit residence with home-style meals, tidy common areas, and a friendly resident community. Located in HSR Layout, Bangalore, with convenient transport links nearby."
+  },
+  {
+    "id": "pg-012",
+    "name": "Whitefield UrbanNest Living",
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "city": "Bangalore",
+    "address": "Whitefield, Bengaluru, Karnataka",
+    "monthlyRent": 19650,
+    "securityDeposit": 39300,
+    "genderPreference": "unisex",
+    "roomTypes": [
+      "Single sharing",
+      "Studio"
+    ],
+    "amenities": [
+      "Wi-Fi",
+      "Gym",
+      "AC",
+      "Power backup",
+      "Laundry"
+    ],
+    "rating": 4.7,
+    "reviews": 72,
+    "availableRooms": 2,
+    "foodAvailable": false,
+    "AC": false,
+    "description": "Modern furnished rooms with flexible common spaces, reliable connectivity, and helpful on-site support. Located in Whitefield, Bangalore, with convenient transport links nearby."
+  },
+  {
+    "id": "pg-013",
+    "name": "Viman Aarambh House",
+    "images": [
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "city": "Pune",
+    "address": "Viman Nagar, Pune, Maharashtra",
+    "monthlyRent": 11000,
+    "securityDeposit": 22000,
+    "genderPreference": "boys",
+    "roomTypes": [
+      "Single sharing",
+      "Double sharing"
+    ],
+    "amenities": [
+      "Wi-Fi",
+      "Housekeeping",
+      "RO water",
+      "Power backup"
+    ],
+    "rating": 4.5,
+    "reviews": 40,
+    "availableRooms": 5,
+    "foodAvailable": true,
+    "AC": true,
+    "description": "A bright, welcoming home with quick access to offices, colleges, and daily essentials. Located in Viman Nagar, Pune, with convenient transport links nearby."
+  },
+  {
+    "id": "pg-014",
+    "name": "Kothrud Olive Courtyard PG",
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "city": "Pune",
+    "address": "Kothrud, Pune, Maharashtra",
+    "monthlyRent": 15950,
+    "securityDeposit": 31900,
+    "genderPreference": "girls",
+    "roomTypes": [
+      "Single sharing",
+      "Double sharing",
+      "Triple sharing"
+    ],
+    "amenities": [
+      "Wi-Fi",
+      "CCTV",
+      "Laundry",
+      "Meals",
+      "Housekeeping"
+    ],
+    "rating": 4.7,
+    "reviews": 58,
+    "availableRooms": 4,
+    "foodAvailable": true,
+    "AC": true,
+    "description": "A secure, sunlit residence with home-style meals, tidy common areas, and a friendly resident community. Located in Kothrud, Pune, with convenient transport links nearby."
+  },
+  {
+    "id": "pg-015",
+    "name": "Hinjawadi UrbanNest Living",
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "city": "Pune",
+    "address": "Hinjawadi, Pune, Maharashtra",
+    "monthlyRent": 20100,
+    "securityDeposit": 40200,
+    "genderPreference": "unisex",
+    "roomTypes": [
+      "Single sharing",
+      "Studio"
+    ],
+    "amenities": [
+      "Wi-Fi",
+      "Gym",
+      "AC",
+      "Power backup",
+      "Laundry"
+    ],
+    "rating": 4.8,
+    "reviews": 75,
+    "availableRooms": 3,
+    "foodAvailable": false,
+    "AC": false,
+    "description": "Modern furnished rooms with flexible common spaces, reliable connectivity, and helpful on-site support. Located in Hinjawadi, Pune, with convenient transport links nearby."
+  },
+  {
+    "id": "pg-016",
+    "name": "Andheri Aarambh House",
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "city": "Mumbai",
+    "address": "Andheri East, Mumbai, Maharashtra",
+    "monthlyRent": 11450,
+    "securityDeposit": 22900,
+    "genderPreference": "boys",
+    "roomTypes": [
+      "Single sharing",
+      "Double sharing"
+    ],
+    "amenities": [
+      "Wi-Fi",
+      "Housekeeping",
+      "RO water",
+      "Power backup"
+    ],
+    "rating": 4.6,
+    "reviews": 43,
+    "availableRooms": 6,
+    "foodAvailable": true,
+    "AC": true,
+    "description": "A bright, welcoming home with quick access to offices, colleges, and daily essentials. Located in Andheri East, Mumbai, with convenient transport links nearby."
+  },
+  {
+    "id": "pg-017",
+    "name": "Powai Olive Courtyard PG",
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "city": "Mumbai",
+    "address": "Powai, Mumbai, Maharashtra",
+    "monthlyRent": 16400,
+    "securityDeposit": 32800,
+    "genderPreference": "girls",
+    "roomTypes": [
+      "Single sharing",
+      "Double sharing",
+      "Triple sharing"
+    ],
+    "amenities": [
+      "Wi-Fi",
+      "CCTV",
+      "Laundry",
+      "Meals",
+      "Housekeeping"
+    ],
+    "rating": 4.8,
+    "reviews": 61,
+    "availableRooms": 5,
+    "foodAvailable": true,
+    "AC": true,
+    "description": "A secure, sunlit residence with home-style meals, tidy common areas, and a friendly resident community. Located in Powai, Mumbai, with convenient transport links nearby."
+  },
+  {
+    "id": "pg-018",
+    "name": "Goregaon UrbanNest Living",
+    "images": [
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=85",
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=85"
+    ],
+    "city": "Mumbai",
+    "address": "Goregaon West, Mumbai, Maharashtra",
+    "monthlyRent": 20550,
+    "securityDeposit": 41100,
+    "genderPreference": "unisex",
+    "roomTypes": [
+      "Single sharing",
+      "Studio"
+    ],
+    "amenities": [
+      "Wi-Fi",
+      "Gym",
+      "AC",
+      "Power backup",
+      "Laundry"
+    ],
+    "rating": 4.9,
+    "reviews": 78,
+    "availableRooms": 4,
+    "foodAvailable": false,
+    "AC": false,
+    "description": "Modern furnished rooms with flexible common spaces, reliable connectivity, and helpful on-site support. Located in Goregaon West, Mumbai, with convenient transport links nearby."
+  }
+]
